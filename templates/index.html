@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Face Recognition</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="brand">🙋‍♀️ Face Recognition</div>
+    <nav class="actions">
+      <a href="#upload" class="nav-link">Upload ảnh</a>
+      <a href="#webcam" class="nav-link">Webcam</a>
+      <a href="https://" class="nav-link" target="_blank" rel="noreferrer">Docs</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Upload multiple images -->
+    <section id="upload" class="card">
+      <h2>📤 Nhận diện từ ảnh (multi-upload)</h2>
+      <form id="upload-form">
+        <input id="image-input" type="file" name="images" accept="image/*" multiple />
+        <button id="btn-upload" type="submit" class="btn primary">Nhận diện</button>
+      </form>
+      <div id="upload-status" class="muted"></div>
+      <div id="gallery" class="grid"></div>
+    </section>
+
+    <!-- Webcam -->
+    <section id="webcam" class="card">
+      <h2>📸 Webcam realtime</h2>
+      <div class="webcam-wrap">
+        <video id="video" autoplay playsinline></video>
+        <canvas id="overlay"></canvas>
+      </div>
+      <div class="controls">
+        <button id="btn-start" class="btn success">Bật webcam</button>
+        <button id="btn-stop" class="btn danger">Tắt webcam</button>
+      </div>
+      <p class="muted">Mẹo: khi bật webcam, nút đang hoạt động sẽ đổi màu. Nhấn “Tắt webcam” để dừng.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Made for class — simple & clean.</span>
+  </footer>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
